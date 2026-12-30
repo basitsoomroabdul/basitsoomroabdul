@@ -1,5 +1,4 @@
 
-<h1 align="center">👋 Hi, I'm 
 <h1 align="center">👋 Hi, I'm Abdul Basit</h1>
 
 <h3 align="center">💻 Full Stack Developer | Web Developer | Technology Enthusiast</h3>
